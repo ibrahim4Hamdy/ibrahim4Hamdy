@@ -85,8 +85,9 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ibrahim4Hamdy&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ibrahim4Hamdy&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=ibrahim4Hamdy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ibrahim4Hamdy&theme=tokyonight" alt="Profile Details" />
 </div>
 
 ---
