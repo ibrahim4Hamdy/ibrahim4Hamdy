@@ -85,7 +85,8 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahim4Hamdy&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ibrahim4Hamdy&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ibrahim4Hamdy&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
