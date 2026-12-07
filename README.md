@@ -85,9 +85,7 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ibrahim4Hamdy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ibrahim4Hamdy&theme=tokyonight" alt="Profile Details" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahim4Hamdy&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
 </div>
 
 ---
